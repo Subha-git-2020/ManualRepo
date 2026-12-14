@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>TestCleanPrWithConflict</members>
+        <members>FakeTestClass</members>
         <name>ApexClass</name>
     </types>
-    <types>
-        <members>Test_3</members>
-        <name>CustomLabel</name>
-    </types>
-    <version>66.0</version>
+    <version>67.0</version>
 </Package>
